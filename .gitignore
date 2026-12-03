@@ -31,3 +31,11 @@ htmlcov/
 # Environment variables & local secrets
 .env
 .env.*
+
+# Local planning documents
+/plan_docs/
+
+# Market data & backtest outputs (never commit raw/curated data)
+/data/
+*.parquet
+*.csv

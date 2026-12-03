@@ -1,0 +1,19 @@
+[project]
+name = "strategy-backtest"
+version = "0.1.0"
+description = "Personal quantitative research and backtesting workspace for Indian equities (NSE)"
+readme = "README.md"
+requires-python = ">=3.11,<3.14"
+dependencies = ["stratbt"]
+
+[tool.uv.workspace]
+members = ["packages/*"]
+
+[tool.uv.sources]
+stratbt = { workspace = true }
+
+[tool.pytest.ini_options]
+testpaths = ["packages/stratbt/tests"]
+markers = [
+    "integration: tests hitting external network services (e.g. Yahoo Finance)",
+]
